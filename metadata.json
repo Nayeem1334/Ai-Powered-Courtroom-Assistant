@@ -1,0 +1,7 @@
+{
+  "name": "AI-Powered Courtroom Assistant",
+  "description": "An AI-driven dashboard to assist legal professionals by providing real-time transcription, legal summaries, relevant case suggestions, and speech analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
